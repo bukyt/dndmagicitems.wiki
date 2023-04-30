@@ -1,4 +1,4 @@
-sp_lisaarmor - loob uue turvise või muudab eksisteerivat, anda tuleb 
+sp_lisaarmor - loob uue turvise või muudab eksisteerivat, anda tuleb \n
    a_hind - numeric, palju maksab kullas
    a_kaal - integer, turvise kaal
    a_ac - integer, turvise AC (stat mis näitab kui raske on inimesele pihta saada) 
