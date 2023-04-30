@@ -1,4 +1,4 @@
-DND maagiliste esemete andmebaasi wiki. <br />
+DND maagiliste esemete andmebaasi wiki. Loojad Joonas Tiitson ja Meelis Rekker. <br />
 
 Andmebaasi mõte on vastavalt DND universiumis olevatele baasesemetele luua uusi maagilisi esemeid. Seda oleks võimalik kasutada enne mängu, et tuua mängitavasse stsenaariumisse ekstra suvalisuse faktorit mõne loodud maagilise eseme implementeerimisega antud stsenaariumisse.<br />
 
