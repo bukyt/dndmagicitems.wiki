@@ -7,4 +7,4 @@ relvad<br />
 turvised<br />
 Vastavalt sellele millisesse tabelisse ese lisati<br />
 <br />
-Tehtud nii et esemed ei kattuks nime pidi ja et saaks kergelt lisada genereeritud esemeid. Teisisõnu uusi looduid esemeid ei lisata baasesemete tabelisse, kuid viimastest tabelitest saab pärida maagiliste esemete baas karakteristikat ja omadusi.<br />
+Tehtud nii et esemed ei kattuks nime pidi ja et saaks kergelt lisada genereeritud esemeid. Teisisõnu, uusi looduid esemeid ei lisata baasesemete tabelisse, kuid viimastest tabelitest saab pärida maagiliste esemete baas karakteristikat ja omadusi. Samuti saab pärida maagilisel asjal oleva efekti infot.<br />
