@@ -41,10 +41,6 @@ sp_loomaagilineese - loob uue maagilise eseme andes ette eksisteeriva eseme ja e
    ese_nimi - varchar eseme nimi<br />
    effekt_nimi - varchar efekti nimi<br />
 
-sp_loomaagilineese - loob uue maagilise eseme andes ette eksisteeriva eseme ja efekti nimed<br />
-   ese_nimi - varchar eseme nimi<br />
-   effekt_nimi - varchar efekti nimi<br />
-
 sp_looMaagilineEseKontrolliga- loob uue maagilise eseme andes ette eksisteeriva eseme ja efektiga ainult juhul kui eseme nimi ja efekti nimi leiduvad tabelites. Kui vähemalt yhte sisenditest vastavates tabelites ei leidu, siis antakse teade et sisendid ei kattu ja midagi ei juhtu.<br />
    ese_nimi - varchar eseme nimi<br />
    effekt_nimi - varchar efekti nimi<br />
