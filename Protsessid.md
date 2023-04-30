@@ -1,6 +1,6 @@
-sp_lisaarmor - loob uue turvise või muudab eksisteerivat, anda tuleb \n
-   a_hind - numeric, palju maksab kullas
-   a_kaal - integer, turvise kaal
+sp_lisaarmor - loob uue turvise või muudab eksisteerivat, anda tuleb <br />
+   a_hind - numeric, palju maksab kullas<br />
+   a_kaal - integer, turvise kaal<br />
    a_ac - integer, turvise AC (stat mis näitab kui raske on inimesele pihta saada) 
    a_kaaluklass - varchar, Light, Medium, Heavy
    a_stealth - boolean, true kui turvis ei mõjuta negatiivselt peitmis veeretusi
