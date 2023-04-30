@@ -1,5 +1,3 @@
-Andmebaasi mõte on vastavalt DND universiumis olevatele baasesemetele luua uusi maagilisi esemeid. Seda oleks võimalik kasutada enne mängu, et tuua mängitavasse stsenaariumisse ekstra suvalisuse faktorit mõne loodud maagilise eseme implementeerimisega antud stsenaariumisse.<br />
-
 Seoses on genereeritud esemed baas esemetega ja genereeritud esemed efektidega.<br />
 <br />
 Esemed on omakorda seoses enda klassile vastava esemega tabelitest <br />
